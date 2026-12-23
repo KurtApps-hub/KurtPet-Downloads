@@ -1,4 +1,4 @@
-# KurtPet v0.1.49 - Icono premium
+# KurtPet v0.1.54 - Cierre oficial
 
 ## Qué es KurtPet
 
@@ -17,10 +17,12 @@ Carnet digital offline-first para mascotas con:
 
 ## Novedades en esta versión
 
-- Icono público huella/carnet completo con aire premium en todas las máscaras.
-- Splash animado claro/oscuro limpio, sin banner previo, corto y saltable.
-- Logo KurtPet en Acerca de sin borde blanco y sin deformar.
-- Sin cambios funcionales respecto a v0.1.48.
+- Icono público huella/carnet premium y splash animado claro/oscuro.
+- Base cifrada robusta en instalación limpia: clave única y Auto Backup desactivado.
+- Alarma de medicamentos completa: Tomado/Posponer, cola para horarios cercanos o iguales y despertar con teléfono bloqueado.
+- Diagnóstico de permisos de alarma en Ajustes, incluido Autostart en Xiaomi/Redmi/Poco.
+- Tarjeta `.kpet` con toda la información escrita: medicamentos con horarios, vacunas, visitas, pesos y notas; tarjetas antiguas compatibles.
+- PIN con auto-desbloqueo al completar el código correcto.
 
 ## Compatibilidad
 

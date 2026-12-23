@@ -4,7 +4,7 @@ Carnet digital offline-first para mascotas, desarrollado por Kurt.
 
 ## Descarga
 
-Descarga la versión pública más reciente desde
+Versión actual: **v0.1.54**. Descarga la versión pública más reciente desde
 [Releases](https://github.com/KurtApps-hub/KurtPet-Downloads/releases).
 
 Este repositorio público contiene solo documentación y descargas.
@@ -16,11 +16,12 @@ repositorio privado.
 - Perfil completo de mascotas: identidad, salud, veterinario y
   contacto de emergencia.
 - Tarjeta `.kpet` cifrada con AES-256-GCM, portable entre
-  dispositivos.
+  dispositivos, con todos los datos escritos de la mascota.
 - PDF completo y PDF de emergencia.
 - Primeros auxilios por especie con guías conservadoras.
 - Base de toxicidad y alimentos seguros por especie.
-- Recordatorios de medicamentos con alarma de pantalla completa.
+- Recordatorios de medicamentos con alarma de pantalla completa y
+  diagnóstico de permisos en Ajustes.
 - Vacunas, visitas veterinarias e historial de peso con gráfica.
 - Álbum de fotos y notas importantes.
 - PIN, biometría, bloqueo automático y modo invitado temporal.
